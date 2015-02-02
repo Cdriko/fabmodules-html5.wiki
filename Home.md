@@ -4,7 +4,7 @@ Fab Modules allow to produce files for different processes using machines typica
 
 ## Getting started
 
-Simply point your web browser to <fabmodules.org>.
+Simply point your web browser to [fabmodules.org](http://fabmodules.org).
 
 ## Documentation
 
