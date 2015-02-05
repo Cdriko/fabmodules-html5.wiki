@@ -4,11 +4,14 @@ Fab Modules allow to produce files for different processes using machines typica
 
 ## Getting started
 
-Simply point your web browser to [fabmodules.org](http://fabmodules.org).
+Simply point your web browser to [fabmodules.org](http://fabmodules.org). 
+
+After that you only need to install mod_server following the how to below. 
 
 ## Documentation
 
 - [How to Install](./How-to-install)
+- [Troubleshooting](./Troubleshooting)
 
 ## License
 
