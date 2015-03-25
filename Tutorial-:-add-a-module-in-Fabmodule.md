@@ -5,5 +5,13 @@ it's easy to add a module for it in fabmodule.
 
 ## conventions
 
-For this example, wee will use "`myModule`" as name of module.
+For this example, wee will use `**myModule**` as name of module.
 Later, you can adapt this name according to the machine you whant (in my repo is `Smoothie_G`)
+
+This example talk about `output` module but I suppose that for others modules it's the same.
+
+# Creating the module
+
+wee will do that by duplicating the module most semblable , for example mod_G :+1: 
+`cp outputs/mod_G.js outputs/mod_myModule.js`
+
