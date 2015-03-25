@@ -12,6 +12,13 @@ This example talk about `output` module but I suppose that for others modules it
 
 # Creating the module
 
-wee will do that by duplicating the module most semblable , for example mod_G :+1: 
+wee will do that by duplicating the module most semblable , for example mod_G : 
+
 `cp outputs/mod_G.js outputs/mod_myModule.js`
+
+Open the mod_myModule.js file in your favorite editor and change : 
+
+* everywhere mod_G_path by mod_myModule_path
+* in  `function mod_load_handler() ` change `globals.output` to the name of your module : globals.output="myModule"
+* in all the processes seted with `mod_add_process` set correctly `["module", "myModule"]`
 
