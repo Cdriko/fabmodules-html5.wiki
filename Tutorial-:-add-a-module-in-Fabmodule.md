@@ -19,6 +19,15 @@ wee will do that by duplicating the module most semblable , for example mod_G :
 Open the mod_myModule.js file in your favorite editor and change : 
 
 * everywhere mod_G_path by mod_myModule_path
-* in  `function mod_load_handler() ` change `globals.output` to the name of your module : globals.output="myModule"
+* in  `function mod_load_handler() ` change `globals.output` to the name of your module : `globals.output="myModule"`
 * in all the processes seted with `mod_add_process` set correctly `["module", "myModule"]`
+* Finaly in the function `mod_myModule_path(path)` set the file output construction according to your machine
+
+# Made the module displayed in the menu
+
+it's done in the file `outputs/mod_outputs.js`
+
+in the  `var output_array` add a line containing the description and the filename of your module : 
+
+`["myModule display text (.gcode)", "outputs/mod_myModule.js"]`
 
